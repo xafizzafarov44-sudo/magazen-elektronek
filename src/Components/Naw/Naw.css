@@ -1,0 +1,119 @@
+.section1 {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* Title */
+.naw__title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #191c1f;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* FLEX WRAP GRID */
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+/* ========================== */
+/* Category Card */
+.card1 {
+  width: 200px;
+  background: #ffffff;
+  border: 1px solid #e4e7e9;
+  border-radius: 12px;
+  padding: 30px 15px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  justify-content: space-between;
+}
+
+.card:hover {
+  border-color: #2da5f3;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transform: translateY(-6px);
+}
+
+/* Image */
+.card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.card h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #191c1f;
+  margin: 0;
+}
+
+/* Actions (optional, agar kerak bo‘lsa) */
+.actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.actions button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #2da5f3;
+  color: #fff;
+}
+
+.actions button.active {
+  background: #ff4d4f;
+  color: #fff;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .card {
+    width: calc(25% - 18px); /* 4 ta */
+  }
+}
+
+@media (max-width: 992px) {
+  .card {
+    width: calc(33.333% - 16px); /* 3 ta */
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: calc(50% - 12px); /* 2 ta */
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 100%; /* 1 ta */
+  }
+}

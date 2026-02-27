@@ -1,0 +1,94 @@
+/* const data = [
+    {
+        img: "./img/product1.png",
+        title: "Barberton Daisy",
+        text: "$119.00"
+    },
+    {
+        img: "./img/product2.png",
+        title: "Angel Wing Begonia",
+        text: "$169.00",
+    },
+    {
+        img: "./img/product3.png",
+        title: "African Violet",
+        text: "$199.00 ",
+        text1: "$229.00"
+    },
+    {
+        img: "./img/product4.png",
+        title: "Beach Spider Lily",
+        text: "$129.00"
+    },
+    {
+        img: "./img/product5.png",
+        title: "Blushing Bromeliad",
+        text: "$139.00"
+    },
+    {
+        img: "./img/product6.png",
+        title: "Aluminum Plant",
+        text: "$179.00"
+    },
+    {
+        img: "./img/product7.png",
+        title: "Bird's Nest Fern",
+        text: "$99.00"
+    },
+    {
+        img: "./img/product8.png",
+        title: "Broadleaf Lady Palm",
+        text: "$59.00"
+    },
+    {
+        img: "./img/product9.png",
+        title: "Chinese Evergreen",
+        text: "$39.00"
+    }
+];
+
+function addUser() {
+    let result = "";
+
+    data.forEach((product) => {
+        result += `
+        <li class="product__item">
+            <img src="${product.img}" alt="" class="product__img">
+            <h3 class="product__title">${product.title}</h3>
+            <p class="product__text">${product.text}</p>
+            <p class="product__text1">${product.text1 || ""}</p>
+        </li>
+        `;
+    });
+
+    document.getElementById("product__list").innerHTML = result;
+}
+
+addUser();
+
+
+
+const data1 = [
+    {
+        img: "./img/section1.png",
+        title: "SUMMER CACTUS & SUCCULENTS",
+        text: " We are an online shop offering a wide range of cheap and trendy plants.",
+        button : "Find More"
+    },    
+    {
+        img: "./img/section2.png",
+        title: "Styling Trends & much more",
+        text: " We are an online plant shop offering a wide range of cheap and trendy plants",
+        button : "Find More"
+
+    },
+    
+];
+
+
+const burger = document.getElementById("burger");
+const nav = document.getElementById("headerlist");
+burger.addEventListener("click", () => {
+    burger.classList.toggle("active");
+    nav.classList.toggle("active");
+}); */
